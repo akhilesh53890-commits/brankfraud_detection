@@ -1,0 +1,8 @@
+
+[OUTPUT REQUIRED] Unsupervised Clustering Explanation:
+By applying K-Means grouping paired with PCA dimensionality reduction, three distinct clusters emerge:
+- Cluster 0: Standard, predictable retail transactional behavior.
+- Cluster 1: High frequency, low-amount velocity accounts (micro-skimming/card testing).
+- Cluster 2: Geographic and time-zone erratic extremes (international high-value theft).
+Unsupervised isolation validates systemic data structures underlying the modeled anomaly.
+    

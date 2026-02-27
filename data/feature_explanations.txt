@@ -1,0 +1,8 @@
+
+[OUTPUT REQUIRED] Explanation of Engineered Features:
+1. Velocity Feature (velocity_txns_per_hour): Counts transactions per hour for an individual account, highlighting burst behaviors common in compromised accounts.
+2. Geospatial Jump (geospatial_jump_km): Calculates distance in KM from the last transaction for the same account. High distances imply physical card cloning.
+3. Impossible Travel Flag (impossible_travel): Triggers if the geospatial jump divided by the time difference denotes a speed exceeding 500 km/h.
+4. Transaction Frequency (txn_freq_per_day): Captures the average daily usage pattern. High frequency signals irregular account utilization.
+5. Risk Score (risk_score): A heuristic composite score combining extreme velocity, geospatial anomalies, and abnormally high amounts, mapped to a 0-100 scale.
+    

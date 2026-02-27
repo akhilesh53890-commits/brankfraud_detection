@@ -1,0 +1,7 @@
+
+[OUTPUT REQUIRED] Phase 4 Model Interpretations:
+1. Confusion Matrix Explanation: True Positives accurately catch fraud, True Negatives signify standard operations. False Positives (customer blockages) and False Negatives (uncaught fraud) demonstrate the precision/recall tradeoff inherent in the classification. 
+2. Precision-Recall Explanation: Precision emphasizes minimizing false positives, preventing high friction for valid cards. Recall guarantees maximum captures of true fraud incidents, which is structurally paramount for banking resilience.
+3. False Positive Rate Discussion: An elevated FPR translates to poor customer experience due to blocked regular cards. The ROC curve delineates our optimized threshold.
+4. Model Comparison: Random Forest drastically outperforms Logistic Regression by capturing the non-linear feature interactions mapped to velocity and geospatial spikes, thus selected as our champion model.
+    

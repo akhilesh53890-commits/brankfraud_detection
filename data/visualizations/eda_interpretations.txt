@@ -1,0 +1,10 @@
+
+[OUTPUT REQUIRED] EDA Interpretations:
+1. Fraud Distribution: Imbalanced dataset simulating real-world scenarios (~95:5 ratio).
+2. Transaction Amount: Fraudulent transactions exhibit higher median transaction values, clustering outside the normal spending peaks.
+3. Time Heatmap: Fraud attempts tend to concentrate during late-night or early-morning non-standard hours.
+4. Merchant Category: Higher fraud rates are observed in specific digital and high-value categories.
+5. Velocity Scatter: High transaction counts per hour, particularly at elevated amounts, strongly indicate fraudulent skimming attacks.
+6. Geospatial Boxplot: Extremely large geospatial jumps highlight impossible physical travel, verifying account takeover.
+7. Correlation: 'risk_score' and 'impossible_travel' demonstrate high positive correlation with 'is_fraud', rendering them powerful predictive features.
+    
